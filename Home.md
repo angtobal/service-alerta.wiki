@@ -18,13 +18,13 @@ Datos(ejemplo):
 
      - espacial.elv: -4500
 
-https://github.com/angtobal/service-alerta/blob/master/alerta_registro.png
+![](https://github.com/angtobal/service-alerta/blob/master/alerta_registro.png)
 
 * Alerta Notificar
 
 URL: http://localhost:9000/alerta/notificar
 
-https://github.com/angtobal/service-alerta/blob/master/alerta_notificar.png
+![](https://github.com/angtobal/service-alerta/blob/master/alerta_notificar.png)
 
 * Alerta Disponible
 
